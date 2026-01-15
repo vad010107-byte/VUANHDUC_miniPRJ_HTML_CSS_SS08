@@ -1,0 +1,98 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    font-family: "Poppins", sans-serif;
+       
+    background-color: #fff7ed;
+    color: #3f2a1d;
+    object-fit: cover;
+}
+.container h1{
+    color: #7c2d12;
+    font-size: 36px;
+    font-family: "Poppins", sans-serif;
+        margin-bottom: 30px;
+}
+.container p{
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+        background-color: #fde68a;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+ .menu {
+    background-color: bisque;
+    text-align: center;
+    color: rgb(153, 108, 50);
+  padding: 10px;
+}
+.menu a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #7c2d12;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu a:hover{
+    background: #d55c0c;
+    border-radius: 6px;
+    padding: 5px;
+
+    color: white;
+}
+.listdoctor {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+   
+}
+
+.doctor-card img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+  
+
+.section{
+    background: #fff7ed;
+    padding: 50px 20px;
+}
+.section h2{
+    color: #7c2d12;
+    font-size: 28px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.banner {
+background-color: #78350f;
+    color: #fff7ed;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 40px;
+
+}
+.doctor-card{
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    background-color: #ffffff;
+    width: 260px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 14px;
+    transition: 0.3s;
+    object-fit: over;
+   
+}
+.doctor-card:hover{
+    transform: translateY(-8px);
+    background-color: #e3ddc7;
+}
